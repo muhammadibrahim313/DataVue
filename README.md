@@ -1,250 +1,73 @@
-
 <div align="center">
-  
-  <!-- Animated Logo (use an animated GIF for the logo) -->
-  <img src="https://your-animated-logo-url.com/datavue-logo.gif" alt="DataVue Animated Logo" width="300"/>
 
-  <!-- Animated Title (using custom HTML and inline CSS) -->
-  <h1>
-    <span style="background: linear-gradient(45deg, #FF6B6B, #4ECDC4, #45B7D1, #FDCB6E);
-                 -webkit-background-clip: text;
-                 -webkit-text-fill-color: transparent;
-                 font-size: 3em;
-                 font-weight: bold;
-                 display: inline-block;
-                 transform: perspective(500px) rotateX(15deg);
-                 text-shadow: 0 5px 10px rgba(0,0,0,0.15);">
-      DataVue: Revolutionizing Data Science
-    </span>
-  </h1>
+# DataVue
 
-  <!-- Animated Tagline -->
-  <p align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2ED573&center=true&vCenter=true&width=435&lines=Your+Data%2C+Your+View%2C+Your+Future;Empowering+the+Next-Gen+Data+Scientists;AI-Driven+Insights+at+Your+Fingertips" alt="Typing SVG" />
-  </p>
+**Upload a dataset, get the EDA done, and learn data science while you do it.**
 
-  <!-- Badges with hover effects -->
-  <p align="center">
-    <a href="https://github.com/genalus/datavue/stargazers">
-      <img src="https://img.shields.io/github/stars/genalus/datavue?style=for-the-badge&logo=starship&color=yellow&logoColor=white" alt="Stars Badge"/>
-    </a>
-    <a href="https://github.com/genalus/datavue/network/members">
-      <img src="https://img.shields.io/github/forks/genalus/datavue?style=for-the-badge&logo=git&color=blue&logoColor=white" alt="Forks Badge"/>
-    </a>
-    <a href="https://github.com/genalus/datavue/pulls">
-      <img src="https://img.shields.io/github/issues-pr/genalus/datavue?style=for-the-badge&logo=github&color=green&logoColor=white" alt="Pull Requests Badge"/>
-    </a>
-    <a href="https://github.com/genalus/datavue/issues">
-      <img src="https://img.shields.io/github/issues/genalus/datavue?style=for-the-badge&logo=codeigniter&color=red&logoColor=white" alt="Issues Badge"/>
-    </a>
-    <a href="https://github.com/genalus/datavue/blob/master/LICENSE">
-      <img alt="License: MIT" src="https://img.shields.io/github/license/genalus/datavue?style=for-the-badge&logo=molecule&color=purple&logoColor=white">
-    </a>
-  </p>
+A Streamlit app built by Team Genalus at a lablab.ai hackathon.
 
+<a href="https://youtu.be/4eHreET_XYA"><img src="https://img.shields.io/badge/Demo-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo video"></a>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+<img src="https://img.shields.io/badge/Groq-Llama_3.3_70B-F55036?style=for-the-badge" alt="Groq">
+<a href="LICENSE"><img src="https://img.shields.io/github/license/muhammadibrahim313/DataVue?style=for-the-badge" alt="License"></a>
 
----
+![DataVue](https://github.com/user-attachments/assets/aa143580-f541-4b2a-a27c-459ecaf30bcf)
 
-<!-- Quick Links 
-  <p align="center">
-    <a href="#-about">About</a> •
-    <a href="#-features">Features</a> •
-    <a href="#-demo">Demo</a> •
-    <a href="#-installation">Installation</a> •
-    <a href="#-team">Team</a> •
-    <a href="#-contributing">Contributing</a>
-  </p> -->
 </div>
 
-<!-- About Section with Particle Background -->
-<h2 align="center">
-  🚀 About DataVue
-</h2>
+## What it does
 
+Most beginners get stuck at the same place: they have a CSV and don't know what to look at first. DataVue walks through it with them.
 
+| Page | What you get |
+|---|---|
+| **Quick DataVue** | Upload a file or pick an example dataset and generate a full ydata-profiling or Sweetviz report in one click. |
+| **EDA with AI** | Step-by-step EDA on your own data or on Iris, Titanic and Wine, with the model explaining what each chart and number means. |
+| **Study DataVue** | A guided course from reading data to regression and classification models (linear models, trees, random forest, SVM, KNN, XGBoost) with code you can follow. |
+| **DataVue Assistant** | A chat assistant for data science and EDA questions, running Llama 3.3 70B on Groq. |
 
+## Demo
 
+[![Watch the demo](https://img.youtube.com/vi/4eHreET_XYA/maxresdefault.jpg)](https://youtu.be/4eHreET_XYA)
 
+## Run it locally
 
-  ![WhatsApp Image 2024-08-30 at 22 40 54_207bfede](https://github.com/user-attachments/assets/aa143580-f541-4b2a-a27c-459ecaf30bcf)
-
-
-</p>
-
-DataVue is not just another data science tool; it's a revolutionary ecosystem designed to transform how we learn, understand, and apply data science. By seamlessly integrating cutting-edge AI with intuitive design, we're democratizing data science education and empowering the next generation of data wizards.
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <img src="https://img.icons8.com/color/96/000000/brain--v2.png" width="60"/>
-        <br>AI-Powered
-      </td>
-      <td align="center">
-        <img src="https://img.icons8.com/color/96/000000/dashboard.png" width="60"/>
-        <br>Interactive
-      </td>
-      <td align="center">
-        <img src="https://img.icons8.com/color/96/000000/learning.png" width="60"/>
-        <br>Educational
-      </td>
-      <td align="center">
-        <img src="https://freemiumicons.com/wp-content/uploads/2022/05/community-helpers-icon.svg" width="60"/>
-        <br>Community-Driven
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
-<!-- Features Section with Animated Icons -->
-<h2 align="center">
-  🌟 Features That Set Us Apart
-</h2>
-
-<div align="center">
-  <img src="https://docs.telerik.com/devtools/wpf/controls/radchartview/features/images/radchartview-features-animations-main-animations.gif" alt="Animated Features" width="80%"/>
-</div>
-
-- 🧠 **AI-Powered EDA**: Uncover hidden patterns with our intelligent analysis engine
-- 📊 **Dynamic Visualizations**: Transform raw data into compelling visual stories
-- 🤖 **24/7 AI Assistant**: Your personal data science mentor, always ready to help
-- 🧹 **Smart Data Cleaning**: Effortlessly prepare your data with AI-driven tools
-- 📚 **Adaptive Learning Paths**: Personalized courses that evolve with your skills
-- 🌐 **Real-time Collaboration**: Work seamlessly with peers on data projects
-- 🔒 **Enterprise-Grade Security**: Your data's safety is our top priority
-
----
-
-<!-- Demo Section with Embedded Video -->
-<h2 align="center">
-  🎥 See DataVue in Action
-</h2>
-  
-  <div class="video-container">
-      <a href="https://youtu.be/4eHreET_XYA?si=jGYNiRt8aSfQoNd1" target="_blank">
-          <img src="https://img.youtube.com/vi/4eHreET_XYA/maxresdefault.jpg" alt="DataVue Demo Video Thumbnail">
-      </a>
-  </div>
-
-<p align="center">
-  👆 Click the image to watch our demo video and see how DataVue is changing the game!
-</p>
-
----
-
-<!-- Installation Section with Animated Terminal -->
-<h2 align="center">
-  💻 Quick Start Guide
-</h2>
-
-<p align="center">
-  <img src="https://cdn.worldvectorlogo.com/logos/quickstart.svg" alt="Installation Steps" width="40%"/>
-</p>
+You need Python 3 and a free [Groq API key](https://console.groq.com/keys).
 
 ```bash
-# Clone the DataVue repository
-git clone https://github.com/muhammadibrahim313/DataVue--Hackathon-.git
-
-# Navigate to the project directory
-cd datavue
-
-# Install dependencies
+git clone https://github.com/muhammadibrahim313/DataVue.git
+cd DataVue
 pip install -r requirements.txt
 
-# Launch DataVue
-python run_datavue.py
+# add your Groq key
+cp .streamlit/secrets.toml.example .streamlit/secrets.toml
+# then edit .streamlit/secrets.toml and set GROQ_API_KEY
+
+streamlit run "👨‍🔧_DataVue_Intro.py"
 ```
 
-For a comprehensive setup guide, check out our [Installation Wizard](https://datavue.com/install).
+`.streamlit/secrets.toml` is in `.gitignore`, so your key stays on your machine.
 
----
+## Stack
 
-<!-- Team Section with Hover Effects -->
-## 👥 Meet Team Genalus
+Streamlit, Groq (Llama 3.3 70B), pandas, NumPy, scikit-learn, Plotly, Seaborn, Matplotlib, ydata-profiling and Sweetviz.
+
+## Team Genalus
 
 <table>
   <tr>
-    <td align="center"><a href="https://github.com/mj-awad17"><img src="https://github.com/mj-awad17.png" width="100px;" alt="M Jawad"/><br /><sub><b>M Jawad</b></sub></a><br /><small></small></td>
-    <td align="center"><a href="https://github.com/muhammadibrahim313"><img src="https://github.com/muhammadibrahim313.png" width="100px;" alt="M Ibrahim"/><br /><sub><b>M Ibrahim</b></sub></a></td>
-    <td align="center"><a href="https://github.com/AlishaAshraf"><img src="https://github.com/AlishaAshraf.png" width="100px;" alt="Alisha Ashraf"/><br /><sub><b>Alisha Ashraf</b></sub></a></td>
-    <td align="center"><a href="https://github.com/fatima5655"><img src="https://github.com/fatima5655.png" width="100px;" alt="Phool Fatima"/><br /><sub><b>Phool Fatima</b></sub></a></td>
-    <td align="center"><a href="https://github.com/Ahmad-Fakhar"><img src="https://github.com/Ahmad-Fakhar.png" width="100px;" alt="Ahmad Fakhar"/><br /><sub><b>Ahmad Fakhar</b></sub></a></td>
+    <td align="center"><a href="https://github.com/mj-awad17"><img src="https://github.com/mj-awad17.png" width="90" alt="M Jawad"/><br/><sub><b>M Jawad</b></sub></a></td>
+    <td align="center"><a href="https://github.com/muhammadibrahim313"><img src="https://github.com/muhammadibrahim313.png" width="90" alt="M Ibrahim Qasmi"/><br/><sub><b>M Ibrahim Qasmi</b></sub></a></td>
+    <td align="center"><a href="https://github.com/AlishaAshraf"><img src="https://github.com/AlishaAshraf.png" width="90" alt="Alisha Ashraf"/><br/><sub><b>Alisha Ashraf</b></sub></a></td>
+    <td align="center"><a href="https://github.com/fatima5655"><img src="https://github.com/fatima5655.png" width="90" alt="Phool Fatima"/><br/><sub><b>Phool Fatima</b></sub></a></td>
+    <td align="center"><a href="https://github.com/Ahmad-Fakhar"><img src="https://github.com/Ahmad-Fakhar.png" width="90" alt="Ahmad Fakhar"/><br/><sub><b>Ahmad Fakhar</b></sub></a></td>
   </tr>
 </table>
 
-## 🤝 Contributing
+## Contact
 
-We welcome contributions from the community! Whether it's bug fixes, feature additions, or documentation improvements, your help is appreciated.
+Questions or ideas? Open an issue, or reach me on [LinkedIn](https://www.linkedin.com/in/ibrahimqasmi313/) or [Kaggle](https://www.kaggle.com/ibrahimqasimi).
 
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+## License
 
-For more details, please read our [Contribution Guidelines](CONTRIBUTING.md).
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 📞 Get in Touch
-
-- 📧 Email: [Gmail](oppoibrahim23@gmail.com)
-- 🐦 Kaggle: [kaggle](https://www.kaggle.com/itshappy)
-- 💼 LinkedIn: [M. Ibrahim Qasmi](https://www.linkedin.com/in/muhammad-ibrahim-qasmi-9876a1297/)
-
----
-
-
-<p align="center">
-  Hover over our avatars to learn more about each team member!
-</p>
-
----
-
-<!-- Contributing Section with Animated Graph -->
-<h2 align="center">
-  🤝 Join the DataVue Revolution
-</h2>
-
-<div align="center">
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7__Y2xP50ls2rzLyPj_rcYmfdFI4ZrgaeFg&s" alt="Contribution Graph" width="80%"/>
-</div>
-
-We believe in the power of community. Whether you're a coding wizard, a data enthusiast, or just someone with great ideas, there's a place for you in the DataVue family.
-
-Check out our [Contribution Guidelines](CONTRIBUTING.md) to get started!
-
----
-
-<!-- Footer with Social Links -->
-<div align="center">
-  <h3>Connect with Us</h3>
-  <a href="https://www.facebook.com/profile.php?id=61560872765839">
-    <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white" alt="Facebook"/>
-  </a>
-  <a href="https://www.linkedin.com/in/muhammad-ibrahim-qasmi-9876a1297/">
-    <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.linkedin.com/in/muhammad-ibrahim-qasmi-9876a1297/">
-    <img src="https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
-  </a>
-</div>
-
-<div align="center">
-  <sub>Built with ❤️ by Team GenAlus . Licensed under <a href="LICENSE">MIT</a>.</sub>
-</div>
-
-<!-- Hidden Gem: Easter Egg -->
-<details>
-  <summary>🥚 You've found a secret!</summary>
-  <p align="center">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPLm6hwMCftZYtIfGKI35reN2qWp6IaytzBA&s" alt="Easter Egg" width="300"/>
-    <br>
-    Congratulations! You've unlocked our hidden DataVue power user badge. Share this on social media with #DataVueSecret to get exclusive access to our beta features!
-  </p>
-</details>
-
+MIT, see [LICENSE](LICENSE).
