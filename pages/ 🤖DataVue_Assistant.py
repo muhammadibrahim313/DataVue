@@ -1,4 +1,5 @@
 import streamlit as st
+import os
 from groq import Groq
 import os
 from datetime import datetime
@@ -40,12 +41,7 @@ def ai_assistant():
     
     
     # Initialize Groq client
-    try:
-        api_key = st.secrets["GROQ_API_KEY"]
-        client = Groq(api_key=api_key)
-    except Exception as e:
-        st.error(f"Error initializing Groq client: {str(e)}")
-        return
+    client = Groq(api_key=os.getenv("GROQ_API_KEY") or "missing")  # without a key the page still opens
     
     # Example questions
     example_questions = [
@@ -109,8 +105,8 @@ def ai_assistant():
                     with open("interaction_log.txt", "a") as log_file:
                         log_file.write(f"{datetime.now()} - Question: {question}\n")
                 
-                except Exception as e:
-                    st.error(f"An error occurred: {str(e)}")
+                except Exception:
+                    st.info("The AI is not available right now. Everything else in this app still works.")
         else:
             st.warning("Please enter a question or select an example question from the sidebar.")
 

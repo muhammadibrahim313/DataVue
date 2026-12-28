@@ -8,6 +8,6 @@ matplotlib
 scikit-learn
 ydata_profiling
 sweetviz
-setuptools
+setuptools<81
 kaleido
 tqdm

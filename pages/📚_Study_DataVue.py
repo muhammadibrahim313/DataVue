@@ -12,13 +12,9 @@ import PIL.Image as Image
 import streamlit as st
 from streamlit.components.v1 import html
 
-from groq import Groq
 import io
 import base64
 
-# Initialize Groq client with API key
-api_key = st.secrets["GROQ_API_KEY"]
-client = Groq(api_key=api_key)
 
 # Set page config
 st.set_page_config(page_title="DataVue - Advanced EDA", layout="wide")

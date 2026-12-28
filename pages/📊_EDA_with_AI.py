@@ -7,11 +7,11 @@ import matplotlib.pyplot as plt
 from sklearn.datasets import load_wine
 from groq import Groq
 import io
+import os
 import base64
 
-# Initialize Groq client with API key
-api_key = st.secrets["GROQ_API_KEY"]
-client = Groq(api_key=api_key)
+# Without a key the page still opens; only the AI insights are missing
+client = Groq(api_key=os.getenv("GROQ_API_KEY") or "missing")
 
 # Set page config
 st.set_page_config(page_title="DataVue - Advanced EDA", layout="wide")
@@ -255,8 +255,8 @@ if st.session_state.data_loaded:
             st.markdown("<h3 class='sub-header'>🔍 AI-Generated Insight</h3>", unsafe_allow_html=True)
             st.write(chat_completion.choices[0].message.content)
             st.session_state.ai_insights = chat_completion.choices[0].message.content
-        except Exception as e:
-            st.error(f"An error occurred while generating AI insights: {e}")
+        except Exception:
+            st.info("The AI is not available right now. Everything else in this app still works.")
 
     # Automated Report Generation Section
     st.markdown("<h2 class='sub-header'>📊 Automated Report Generation</h2>", unsafe_allow_html=True)
