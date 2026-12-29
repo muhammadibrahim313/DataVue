@@ -11,7 +11,7 @@ A Streamlit app built by Team Genalus at a lablab.ai hackathon.
 <img src="https://img.shields.io/badge/Groq-Llama_3.3_70B-F55036?style=for-the-badge" alt="Groq">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/muhammadibrahim313/DataVue?style=for-the-badge" alt="License"></a>
 
-![DataVue](https://github.com/user-attachments/assets/aa143580-f541-4b2a-a27c-459ecaf30bcf)
+<img src="docs/cover.jpg" alt="Loose marbles sort themselves into a bar chart" width="100%">
 
 </div>
 
